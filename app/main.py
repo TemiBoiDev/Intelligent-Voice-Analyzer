@@ -19,6 +19,7 @@ from iva.audio import (
     normalize_audio,
     prepare_audio,
     validate_audio_duration,
+    validate_human_voice,
 )
 from iva.inference import Analyzer
 from iva.result_format import format_gender_prediction, format_speaker_prediction
